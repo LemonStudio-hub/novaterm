@@ -1,0 +1,1 @@
+/home/dev/projects/novaterm/android/app/src/main/cpp/CMakeLists.txt

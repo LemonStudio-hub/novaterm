@@ -1,0 +1,22 @@
+#!/usr/bin/env sh
+
+set -e
+
+# 定义 Gradle 主目录
+GRADLE_HOME="$HOME/.gradle/wrapper/dists/gradle-8.0-bin/"
+
+# 查找 Gradle 可执行文件
+if [ -d "$GRADLE_HOME" ]; then
+    GRADLE_DIR=$(ls -d "$GRADLE_HOME"* | head -1)
+    GRADLE_EXECUTABLE="$GRADLE_DIR/bin/gradle"
+    if [ -f "$GRADLE_EXECUTABLE" ]; then
+        exec "$GRADLE_EXECUTABLE" "$@"
+    fi
+fi
+
+# 如果找不到，下载并安装 Gradle
+echo "Downloading Gradle..."
+wget -O gradle.zip https://mirrors.cloud.tencent.com/gradle/gradle-8.0-bin.zip
+unzip gradle.zip
+chmod +x gradle-8.0/bin/gradle
+exec ./gradle-8.0/bin/gradle "$@"

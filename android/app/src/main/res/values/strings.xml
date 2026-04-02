@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Novaterm</string>
+    <string name="terminal_initialized">Terminal initialized</string>
+    <string name="execute_command">Execute</string>
+    <string name="command_hint">Enter command</string>
+    <string name="terminal_output">Terminal output</string>
+</resources>

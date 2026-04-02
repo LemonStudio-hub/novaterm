@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/home/dev/projects/novaterm/android/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/dev/projects/novaterm/android-sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/dev/projects/novaterm/android/app/.cxx/RelWithDebInfo/1y6253s5/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/dev/projects/novaterm/android-sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/dev/projects/novaterm/android/app/.cxx/RelWithDebInfo/1y6253s5/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/home/dev/projects/novaterm/android-sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/home/dev/projects/novaterm/android-sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

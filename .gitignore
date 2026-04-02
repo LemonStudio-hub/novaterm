@@ -1,0 +1,49 @@
+# Android build files
+android/build/
+android/app/build/
+android/.gradle/
+
+# Rust build files
+rust/target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Gradle files
+.gradle/
+gradle-wrapper.jar
+
+# Local configuration files
+local.properties
+
+# Generated files
+*.class
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Android SDK (if not using system-wide)
+android-sdk/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+logs/
+*.log
+
+# Backup files
+*.bak
+*.backup

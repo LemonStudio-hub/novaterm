@@ -1,0 +1,2 @@
+/home/dev/projects/novaterm/android/app/.cxx/RelWithDebInfo/1y6253s5/x86/CMakeFiles/edit_cache.dir
+/home/dev/projects/novaterm/android/app/.cxx/RelWithDebInfo/1y6253s5/x86/CMakeFiles/rebuild_cache.dir
